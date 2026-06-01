@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pilar - Escritório de Arquitetura e Interiores</title>
+    
+    <!-- Fonte Anta do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anta&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+
+</head>
+<body>
+
+    <!-- Navegação Estilo Glassmorphism -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-nav" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+    <!-- Sua logo inserida aqui -->
+    <img src="logo.png" alt="Logo Pilar Arquitetura" class="logo-img">
+    <span class="logo-text">ILAR</span>
+</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fa-solid fa-bars fs-2 text-dark"></i>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header id="inicio" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-md-6 hero-text reveal">
+                    <h1 class="display-3 fw-bold">Mais que construir<br> <span class="highlight">realizamos sonhos</span></h1>
+                    <p class="lead mt-4 text-muted">A excelência que o seu projeto merece, do conceito à execução.</p>
+                    <a href="#contato" class="btn btn-modern mt-3">Fale Conosco</a>
+                </div>
+                <div class="col-md-6 reveal slide-right">
+                    <div class="image-wrapper shadow-lg rounded-4 overflow-hidden">
+                        <!-- Imagem da Frente -->
+                        <img src="frente.png" alt="Arquitetura Pilar" class="img-fluid hero-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="about-section py-5">
+        <div class="container text-center py-5 reveal">
+            <h2 class="display-5 mb-3">Pilar a base dos seus sonhos</h2>
+            <p class="fs-5 text-muted max-w-700 mx-auto">Design, conforto e personalidade em cada detalhe do seu projeto.</p>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="services-section py-5 bg-light">
+        <div class="container py-5">
+            <div class="row g-5 justify-content-center">
+                
+                <!-- Card 1: Interiores -->
+                <div class="col-lg-5 col-md-6 reveal slide-up">
+                    <div class="card modern-card border-0 h-100 shadow-sm rounded-4">
+                        <div class="card-img-wrapper">
+                            <img src="casa.webp" class="card-img-top" alt="Design de Interiores">
+                        </div>
+                        <div class="card-body text-center p-5">
+                            <h3 class="card-title h2 mb-3">
+                                <i class="fa-solid fa-couch brand-color mb-3 d-block fs-1"></i>
+                                Design de Interiores
+                            </h3>
+                            <p class="card-text text-muted fs-6">Conforto, elegância e personalidade em cada espaço.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 2: Arquitetura -->
+                <div class="col-lg-5 col-md-6 reveal slide-up" style="transition-delay: 0.2s;">
+                    <div class="card modern-card border-0 h-100 shadow-sm rounded-4">
+                        <div class="card-img-wrapper">
+                            <img src="fora.jpg" class="card-img-top" alt="Arquitetura">
+                        </div>
+                        <div class="card-body text-center p-5">
+                            <h3 class="card-title h2 mb-3">
+                                <i class="fa-solid fa-pen-ruler brand-color mb-3 d-block fs-1"></i>
+                                Arquitetura
+                            </h3>
+                            <p class="card-text text-muted fs-6">Arquitetura é transformar sonhos em espaços reais.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="contact-section py-5">
+        <div class="container py-5">
+            <div class="row text-center mb-5 reveal">
+                <div class="col-md-4 mb-4">
+                    <div class="contact-box p-4 rounded-4 shadow-sm bg-white h-100">
+                        <i class="fa-brands fa-instagram fs-1 mb-3 brand-color"></i>
+                        <h4 class="h5">Instagram</h4>
+                        <p class="text-muted mb-0">@pilar.arquitetura</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="contact-box p-4 rounded-4 shadow-sm bg-white h-100">
+                        <i class="fa-brands fa-whatsapp fs-1 mb-3 brand-color"></i>
+                        <h4 class="h5">WhatsApp</h4>
+                        <p class="text-muted mb-0">(38) 99847-5216</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="contact-box p-4 rounded-4 shadow-sm bg-white h-100">
+                        <i class="fa-solid fa-location-dot fs-1 mb-3 brand-color"></i>
+                        <h4 class="h5">Endereço</h4>
+                        <p class="text-muted mb-0">Avenida Deputado Esteves Rodrigues<br>1420 - Centro, Montes Claros - MG</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mapa Embutido Moderno -->
+            <div class="row reveal">
+                <div class="col-12">
+                    <div class="map-container shadow-lg rounded-4 overflow-hidden">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=Avenida%20Deputado%20Esteves%20Rodrigues%201420%20-%20Centro,%20Montes%20Claros%20-%20MG&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/5538998475216" class="whatsapp-float shadow-lg" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

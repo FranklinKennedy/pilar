@@ -1,0 +1,215 @@
+/* Variáveis de Cores (Paleta do Panfleto) */
+:root {
+    --primary-color: #1a1a1a;
+    --brand-color: #bfa98d;
+    --brand-color-dark: #8c765c;
+    --bg-light: #fdfcfb;
+    --card-bg: #f4eee6;
+}
+
+/* Tipografia e Configurações Globais */
+body {
+    font-family: 'Anta', sans-serif;
+    color: var(--primary-color);
+    background-color: var(--bg-light);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+.brand-color { color: var(--brand-color-dark); }
+.max-w-700 { max-width: 700px; }
+
+/* Navbar com Glassmorphism (Efeito Vidro) */
+.glass-nav {
+    background: rgba(253, 252, 251, 0.7);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.4s ease;
+    padding: 15px 0;
+}
+
+.glass-nav.scrolled {
+    padding: 8px 0;
+    background: rgba(253, 252, 251, 0.95);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.logo-text {
+    font-size: 2rem;
+    letter-spacing: 3px;
+    color: var(--primary-color);
+}
+
+.nav-link {
+    color: var(--primary-color);
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+/* Sublinhado animado no menu */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--brand-color-dark);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after { width: 100%; }
+
+/* Botão Moderno */
+.btn-modern {
+    background-color: var(--brand-color-dark);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.btn-modern:hover {
+    background-color: transparent;
+    color: var(--brand-color-dark);
+    border-color: var(--brand-color-dark);
+    transform: translateY(-3px);
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    padding-top: 100px;
+}
+
+.hero-text .highlight {
+    position: relative;
+    display: inline-block;
+    color: var(--brand-color-dark);
+}
+
+.hero-text .highlight::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 20px;
+    bottom: 5px;
+    left: 0;
+    background-color: rgba(191, 169, 141, 0.3);
+    z-index: -1;
+}
+
+.hero-img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Cards Modernos */
+.modern-card {
+    background-color: var(--card-bg);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.modern-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-img-wrapper {
+    height: 300px;
+    overflow: hidden;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.modern-card:hover .card-img-wrapper img {
+    transform: scale(1.08);
+}
+
+/* Box de Contato */
+.contact-box {
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.03);
+}
+
+.contact-box:hover {
+    transform: translateY(-5px);
+    border-color: var(--brand-color);
+}
+
+/* Botão Flutuante do WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    width: 65px;
+    height: 65px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    z-index: 1000;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.15) rotate(-5deg);
+    color: #fff;
+    background-color: #20b858;
+}
+
+/* --- CLASSES DE ANIMAÇÃO NO SCROLL --- */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.slide-right { transform: translateX(50px); }
+.slide-right.active { transform: translateX(0); }
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .hero-img { height: 400px; }
+    .hero-text h1 { font-size: 2.8rem; }
+    .whatsapp-float {
+        bottom: 20px;
+        right: 20px;
+        width: 55px;
+        height: 55px;
+        font-size: 30px;
+    }
+}
+
+/* Configuração da Logo em Imagem */
+.logo-img {
+    height: 50px; /* Altura ideal para a barra de navegação */
+    width: auto;
+    transition: all 0.4s ease;
+}
+
+/* Reduz o tamanho da logo suavemente quando o usuário rolar a página */
+.glass-nav.scrolled .logo-img {
+    height: 40px; 
+}
